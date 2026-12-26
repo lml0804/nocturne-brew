@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>空間方案｜深夜自習咖啡廳 24H</title>
+  <meta name="description" content="查看深夜自習咖啡廳 33 個獨立單元完整規格：單人隔間 18 間、雙人包廂 10 間、多人討論區 5 間。比較每小時費率、外接螢幕與色溫閱讀燈配置。">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <!-- 全站共用頂部導覽列 -->
+  <header class="site-header">
+    <div class="container nav-container">
+      <a href="index.html" class="brand-logo">
+        深夜自習咖啡廳 <span>24H</span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-controls="primary-nav" aria-expanded="false" aria-label="開啟或關閉導覽選單">
+        <span class="nav-toggle__bar"></span>
+        <span class="nav-toggle__bar"></span>
+        <span class="nav-toggle__bar"></span>
+      </button>
+
+      <nav id="primary-nav" class="nav-menu" aria-label="主導覽列">
+        <ul class="nav-list">
+          <li class="nav-item">
+            <a href="index.html" class="nav-link">首頁</a>
+          </li>
+          <li class="nav-item">
+            <a href="spaces.html" class="nav-link active" aria-current="page">空間方案</a>
+          </li>
+          <li class="nav-item">
+            <a href="menu.html" class="nav-link">深夜菜單</a>
+          </li>
+          <li class="nav-item">
+            <a href="about.html" class="nav-link">關於品牌</a>
+          </li>
+        </ul>
+        <a href="https://booking.example.com" class="btn btn--primary btn--sm nav-cta" target="_blank" rel="noopener noreferrer">
+          立即預約
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. 頁面標頭區 -->
+    <section class="section section--alt">
+      <div class="container">
+        <header class="section-header" style="margin-bottom: 0;">
+          <span class="section-eyebrow">Spaces &amp; Equipment</span>
+          <h1 class="section-title" style="font-size: 2.35rem;">空間方案與硬體規格</h1>
+          <p class="section-desc">
+            全館共配置 33 個獨立單元，採 24 小時按小時計費。每個空間皆提供可調色溫閱讀燈、獨立空調調節與隔音強化，點擊下方標籤可切換檢視詳細規格。
+          </p>
+        </header>
+      </div>
+    </section>
+
+    <!-- 2. 互動式房型切換與規格區（由 script.js 驅動） -->
+    <section class="section">
+      <div class="container">
+        <div class="hero-actions" role="tablist" aria-label="選擇空間房型" style="margin-bottom: 2rem;">
+          <button type="button" class="btn btn--primary tab-btn is-active" role="tab" aria-selected="true" aria-controls="panel-single" data-target="panel-single">
+            單人隔間（18 間）
+          </button>
+          <button type="button" class="btn btn--outline tab-btn" role="tab" aria-selected="false" aria-controls="panel-double" data-target="panel-double">
+            雙人包廂（10 間）
+          </button>
+          <button type="button" class="btn btn--outline tab-btn" role="tab" aria-selected="false" aria-controls="panel-group" data-target="panel-group">
+            多人討論區（5 間）
+          </button>
+        </div>
+
+        <!-- 單人隔間明細面板 -->
+        <article id="panel-single" class="card card--horizontal space-detail-panel" role="tabpanel">
+          <div class="card__media">
+            <img src="img/space-single.jpg" alt="單人獨立木質隔間近景，桌面整潔並配備可調色溫檯燈與外接螢幕">
+          </div>
+          <div class="card__body">
+            <div class="card__meta">
+              <span class="tag tag--accent">無聲專注區</span>
+              <span>總數：18 間</span>
+            </div>
+            <h2 class="card__title" style="font-size: 1.6rem;">單人隔間</h2>
+            <p class="card__text">
+              針對準備考試的學生與需要長時間深度專注的接案設計師打造。高隔音獨立隔間確保視覺與聽覺零干擾，桌深充足可同時平放筆電與參考書。
+            </p>
+            <ul class="footer-info" style="margin-bottom: 1.5rem; color: var(--text-secondary);">
+              <li>• <strong>硬體配備：</strong>可調色溫閱讀燈、外接螢幕與對應線材、獨立電源插座</li>
+              <li>• <strong>環境控制：</strong>獨立空調風量／溫度調節、強化隔音材質</li>
+              <li>• <strong>推薦客群：</strong>備考學生、深度專注自由工作者</li>
+            </ul>
+            <div class="card__price-row">
+              <span class="price-tag">NT$ 120 <small>/ hr（低消另計 NT$ 150）</small></span>
+              <a href="https://booking.example.com?type=single" class="btn btn--primary btn--sm" target="_blank" rel="noopener noreferrer">
+                預約此房型
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 雙人包廂明細面板 -->
+        <article id="panel-double" class="card card--horizontal space-detail-panel" role="tabpanel" hidden>
+          <div class="card__media">
+            <img src="img/space-double.jpg" alt="雙人靜音包廂內景，兩組並排木質工作位搭配暖黃壁燈照明">
+          </div>
+          <div class="card__body">
+            <div class="card__meta">
+              <span class="tag tag--accent">雙人協作包廂</span>
+              <span>總數：10 間</span>
+            </div>
+            <h2 class="card__title" style="font-size: 1.6rem;">雙人包廂</h2>
+            <p class="card__text">
+              具備隱密隔間與優異隔音表現，適合雙人共讀、低聲討論或設計師與客戶深夜對稿。獨立門片隔絕走道聲音，兼顧專注與交流需求。
+            </p>
+            <ul class="footer-info" style="margin-bottom: 1.5rem; color: var(--text-secondary);">
+              <li>• <strong>硬體配備：</strong>雙組可調色溫閱讀燈、外接螢幕與轉接線材、多組插座</li>
+              <li>• <strong>環境控制：</strong>獨立空調溫控、雙層隔音門設計</li>
+              <li>• <strong>推薦客群：</strong>雙人共讀者、接案設計師與合作夥伴</li>
+            </ul>
+            <div class="card__price-row">
+              <span class="price-tag">NT$ 220 <small>/ hr（每人低消 NT$ 150）</small></span>
+              <a href="https://booking.example.com?type=double" class="btn btn--primary btn--sm" target="_blank" rel="noopener noreferrer">
+                預約此房型
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 多人討論區明細面板 -->
+        <article id="panel-group" class="card card--horizontal space-detail-panel" role="tabpanel" hidden>
+          <div class="card__media">
+            <img src="img/space-group.jpg" alt="多人討論區長桌空間，配備大型共享外接螢幕與深色木質裝潢">
+          </div>
+          <div class="card__body">
+            <div class="card__meta">
+              <span class="tag tag--accent">團隊討論專區</span>
+              <span>總數：5 間</span>
+            </div>
+            <h2 class="card__title" style="font-size: 1.6rem;">多人討論區</h2>
+            <p class="card__text">
+              專為大學生報告小組與深夜創業團隊規劃的封閉式討論空間，配備大型長桌與共享外接螢幕，在討論期間無須擔心干擾其他單人自習者。
+            </p>
+            <ul class="footer-info" style="margin-bottom: 1.5rem; color: var(--text-secondary);">
+              <li>• <strong>硬體配備：</strong>大型共享外接螢幕與線材、桌面電源排插、可調照明</li>
+              <li>• <strong>環境控制：</strong>獨立空調強度調節、封閉式強化隔音包廂</li>
+              <li>• <strong>推薦客群：</strong>報告討論小組、跨時區會議團隊</li>
+            </ul>
+            <div class="card__price-row">
+              <span class="price-tag">NT$ 300 <small>/ hr（每人低消 NT$ 150）</small></span>
+              <a href="https://booking.example.com?type=group" class="btn btn--primary btn--sm" target="_blank" rel="noopener noreferrer">
+                預約此房型
+              </a>
+            </div>
+          </div>

@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>深夜自習咖啡廳 24H｜靜謐獨立包廂與專業硬體支援</title>
+  <meta name="description" content="24 小時營運的深夜自習咖啡廳，提供單人隔間 18 間、雙人包廂 10 間與多人討論區 5 間。配備可調色溫閱讀燈、外接螢幕與線材、獨立空調，立即線上查看即時空位並預約。">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <!-- 全站共用頂部導覽列 -->
+  <header class="site-header">
+    <div class="container nav-container">
+      <a href="index.html" class="brand-logo">
+        深夜自習咖啡廳 <span>24H</span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-controls="primary-nav" aria-expanded="false" aria-label="開啟或關閉導覽選單">
+        <span class="nav-toggle__bar"></span>
+        <span class="nav-toggle__bar"></span>
+        <span class="nav-toggle__bar"></span>
+      </button>
+
+      <nav id="primary-nav" class="nav-menu" aria-label="主導覽列">
+        <ul class="nav-list">
+          <li class="nav-item">
+            <a href="index.html" class="nav-link active" aria-current="page">首頁</a>
+          </li>
+          <li class="nav-item">
+            <a href="spaces.html" class="nav-link">空間方案</a>
+          </li>
+          <li class="nav-item">
+            <a href="menu.html" class="nav-link">深夜菜單</a>
+          </li>
+          <li class="nav-item">
+            <a href="about.html" class="nav-link">關於品牌</a>
+          </li>
+        </ul>
+        <a href="https://booking.example.com" class="btn btn--primary btn--sm nav-cta" target="_blank" rel="noopener noreferrer">
+          立即預約
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. Hero 主視覺區 -->
+    <section class="hero-section">
+      <div class="container">
+        <div class="hero-content">
+          <span class="hero-badge">24 小時開放｜即時席次查詢</span>
+          <h1 class="hero-title">深夜靜謐席次，隨時就座</h1>
+          <p class="hero-subtitle">
+            全館共 33 個獨立隔音單元，專為長時間備考與深夜設計辦公打造。配備可調色溫閱讀燈、外接螢幕與線材、獨立溫控空調。
+          </p>
+          <div class="hero-actions">
+            <a href="https://booking.example.com" class="btn btn--primary" target="_blank" rel="noopener noreferrer">
+              立即預約（查看即時空位）
+            </a>
+            <a href="spaces.html" class="btn btn--outline">
+              瀏覽空間方案
+            </a>
+          </div>
+          <div class="hero-meta">
+            <span>獨立席次：<strong>33 間</strong></span>
+            <span>計費基準：<strong>NT$ 120 / 小時起</strong></span>
+            <span>低消規範：<strong>NT$ 150 / 人</strong></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. 空間價格速覽卡片 -->
+    <section class="section">
+      <div class="container">
+        <header class="section-header">
+          <span class="section-eyebrow">Spaces &amp; Rates</span>
+          <h2 class="section-title">空間配置與計費速覽</h2>
+          <p class="section-desc">全館採按小時計費，依專注程度與協作需求區分為三種獨立單元，可透過外部訂位系統確認即時空位。</p>
+        </header>
+
+        <div class="grid-3">
+          <!-- 單人隔間 -->
+          <article class="card">
+            <div class="card__media">
+              <img src="img/space-single.jpg" alt="單人獨立木質隔間，桌面配備可調色溫閱讀燈與外接螢幕">
+            </div>
+            <div class="card__body">
+              <div class="card__meta">
+                <span>單人無聲專區</span>
+                <span>共 18 間</span>
+              </div>
+              <h3 class="card__title">單人隔間</h3>
+              <p class="card__text">
+                專為長時間備考學生與深度專注工作者設計。高隔音獨立隔間，附可調色溫閱讀燈、外接螢幕與獨立空調調節。
+              </p>
+              <div class="card__price-row">
+                <span class="price-tag">NT$ 120 <small>/ hr</small></span>
+                <a href="spaces.html" class="text-link">查看規格 →</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 雙人包廂 -->
+          <article class="card">
+            <div class="card__media">
+              <img src="img/space-double.jpg" alt="雙人靜音包廂內景，配備兩組獨立工作位與暖黃壁燈照明">
+            </div>
+            <div class="card__body">
+              <div class="card__meta">
+                <span>雙人協作空間</span>
+                <span>共 10 間</span>
+              </div>
+              <h3 class="card__title">雙人包廂</h3>
+              <p class="card__text">
+                適合雙人共讀、接案設計師與客戶對稿。具備良好隔音與充裕桌面深度，支援外接螢幕與線材配置。
+              </p>
+              <div class="card__price-row">
+                <span class="price-tag">NT$ 220 <small>/ hr</small></span>
+                <a href="spaces.html" class="text-link">查看規格 →</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 多人討論區 -->
+          <article class="card">
+            <div class="card__media">
+              <img src="img/space-group.jpg" alt="多人討論區長桌空間，配備大型共享螢幕與深色木質裝潢">
+            </div>
+            <div class="card__body">
+              <div class="card__meta">
+                <span>團隊討論包廂</span>
+                <span>共 5 間</span>
+              </div>
+              <h3 class="card__title">多人討論區</h3>
+              <p class="card__text">
+                適合夜貓專案團隊與報告討論，獨立包廂隔絕外部干擾，配備長桌、外接螢幕與穩定電力插座。
+              </p>
+              <div class="card__price-row">
+                <span class="price-tag">NT$ 300 <small>/ hr</small></span>
+                <a href="spaces.html" class="text-link">查看規格 →</a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="section-footer">
+          <a href="spaces.html" class="btn btn--outline">查看完整空間比較表</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. 深夜咖啡主打推薦 -->
+    <section class="section section--alt">
+      <div class="container">
+        <header class="section-header">
+          <span class="section-eyebrow">Midnight Menu</span>
+          <h2 class="section-title">深夜咖啡主打推薦</h2>
+          <p class="section-desc">全品項皆符合每人 NT$ 150 低消門檻，另有鮮榨果汁與深夜微醺調酒可供選擇。</p>
+        </header>
+
+        <div class="grid-2">
+          <article class="card card--horizontal">
+            <div class="card__media">
+              <img src="img/menu-coffee-americano.jpg" alt="深色木桌上放置一杯熱深焙美式黑咖啡，呈現琥珀色泡沫">
+            </div>
+            <div class="card__body">
+              <div class="card__meta">
+                <span class="tag tag--accent">高咖啡因</span>
+              </div>
+              <h3 class="card__title">深焙美式</h3>
+              <p class="card__text">
+                口感厚實、焦糖與黑巧克力尾韻明確，專為深夜需要快速進入專注狀態設計。
+              </p>
+              <div class="card__price-row">
+                <span class="price-tag">NT$ 150</span>
+                <a href="menu.html" class="text-link">完整菜單 →</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card card--horizontal">
+            <div class="card__media">
+              <img src="img/menu-coffee-coldbrew.jpg" alt="透明厚底玻璃杯盛裝冰滴單品咖啡與大冰球，背景為暗調木質桌面">
+            </div>
+            <div class="card__body">
+              <div class="card__meta">
+                <span class="tag tag--accent">長時間緩釋提神</span>
+              </div>
+              <h3 class="card__title">冰滴單品</h3>
+              <p class="card__text">
+                低溫慢滴萃取，酸質柔和不刺激腸胃，適合長時間連續閱讀與設計工作飲用。
+              </p>
+              <div class="card__price-row">
+                <span class="price-tag">NT$ 180</span>
+                <a href="menu.html" class="text-link">完整菜單 →</a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="section-footer">
+          <a href="menu.html" class="btn btn--outline">瀏覽全部飲品菜單</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. 營業規範提醒 -->
+    <section class="section">
+      <div class="container">
+        <header class="section-header">
+          <span class="section-eyebrow">House Rules</span>
+          <h2 class="section-title">營業規範提醒</h2>
+          <p class="section-desc">為維護全館 24 小時的閱讀與工作品質，入座前請確認以下基本規定。</p>
+        </header>
+
+        <div class="rules-grid">
+          <article class="rule-item">
+            <h3 class="rule-item__title">01｜24 小時全天候營運</h3>
+            <p class="rule-item__text">
+              全年無休提供深夜自習與辦公席次。點擊「立即預約」即可前往外部訂位系統查看即時剩餘空位。
+            </p>
+          </article>
+
+          <article class="rule-item">
+            <h3 class="rule-item__title">02｜收費與低消基準</h3>
+            <p class="rule-item__text">
+              空間按小時計費（單人 120／雙人 220／多人 300 元），另設每人低消 NT$ 150，可折抵菜單內飲品。
+            </p>
+          </article>
+
+          <article class="rule-item">
+            <h3 class="rule-item__title">03｜音量與通話管制</h3>
+            <p class="rule-item__text">
+              單人隔間區域請保持靜音，手機轉為震動；如需語音通話或會議討論，請預約雙人或多人獨立包廂。
+            </p>
+          </article>
+
+          <article class="rule-item">
+            <h3 class="rule-item__title">04｜硬體設備與環境調節</h3>
+            <p class="rule-item__text">
+              提供可調色溫閱讀燈、外接螢幕與對應線材，空調強度可依個人舒適度微調；離開時請愛惜歸位。
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 全站共用頁尾 -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <p class="footer-brand">深夜自習咖啡廳 24H</p>
+          <p>專為備考學生與深夜工作者打造的靜謐空間。理性、克制、全天候維持最佳專注條件。</p>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">網站導覽</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">首頁</a></li>
+            <li><a href="spaces.html">空間方案</a></li>
+            <li><a href="menu.html">深夜菜單</a></li>
+            <li><a href="about.html">關於品牌</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">營運資訊</h3>
+          <ul class="footer-info">
+            <li>營業時間：24 小時（全年無休）</li>
+            <li>消費規定：按小時計費／低消 NT$ 150</li>
+            <li>線上訂位：<a href="https://booking.example.com" target="_blank" rel="noopener noreferrer" style="color: var(--accent-color);">前往外部訂位系統</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 深夜自習咖啡廳 24H. All rights reserved.</p>
+        <p>請遵守館內靜音公約，共同維護專注環境。</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

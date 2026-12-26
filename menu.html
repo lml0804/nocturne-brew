@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>深夜菜單｜深夜自習咖啡廳 24H</title>
+  <meta name="description" content="深夜自習咖啡廳飲品菜單：提神黑咖啡、鮮榨果汁與深夜微醺調酒。全品項皆符合每人低消 NT$ 150 門檻，支援分類篩選瀏覽。">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <!-- 全站共用頂部導覽列 -->
+  <header class="site-header">
+    <div class="container nav-container">
+      <a href="index.html" class="brand-logo">
+        深夜自習咖啡廳 <span>24H</span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-controls="primary-nav" aria-expanded="false" aria-label="開啟或關閉導覽選單">
+        <span class="nav-toggle__bar"></span>
+        <span class="nav-toggle__bar"></span>
+        <span class="nav-toggle__bar"></span>
+      </button>
+
+      <nav id="primary-nav" class="nav-menu" aria-label="主導覽列">
+        <ul class="nav-list">
+          <li class="nav-item">
+            <a href="index.html" class="nav-link">首頁</a>
+          </li>
+          <li class="nav-item">
+            <a href="spaces.html" class="nav-link">空間方案</a>
+          </li>
+          <li class="nav-item">
+            <a href="menu.html" class="nav-link active" aria-current="page">深夜菜單</a>
+          </li>
+          <li class="nav-item">
+            <a href="about.html" class="nav-link">關於品牌</a>
+          </li>
+        </ul>
+        <a href="https://booking.example.com" class="btn btn--primary btn--sm nav-cta" target="_blank" rel="noopener noreferrer">
+          立即預約
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. 頁面標頭區 -->
+    <section class="section section--alt">
+      <div class="container">
+        <header class="section-header" style="margin-bottom: 0;">
+          <span class="section-eyebrow">Midnight Menu</span>
+          <h1 class="section-title" style="font-size: 2.35rem;">深夜菜單</h1>
+          <p class="section-desc">
+            全品項皆符合每人低消 NT$ 150 門檻。依「提神專注」、「無咖啡因補水」與「靈感微醺放鬆」劃分，點擊下方按鈕可即時篩選品項。
+          </p>
+        </header>
+      </div>
+    </section>
+
+    <!-- 2. 分類篩選列與品項網格（由 script.js 驅動） -->
+    <section class="section">
+      <div class="container">
+        <div class="hero-actions menu-filter-bar" role="group" aria-label="菜單分類篩選" style="margin-bottom: 2.5rem;">
+          <button type="button" class="btn btn--primary btn--sm filter-btn is-active" data-filter="all">全部品項</button>
+          <button type="button" class="btn btn--outline btn--sm filter-btn" data-filter="coffee">提神黑咖啡</button>
+          <button type="button" class="btn btn--outline btn--sm filter-btn" data-filter="juice">鮮榨果汁</button>
+          <button type="button" class="btn btn--outline btn--sm filter-btn" data-filter="cocktail">深夜微醺調酒</button>
+        </div>
+
+        <div class="grid-3">
+          <!-- 提神黑咖啡 1 -->
+          <article class="card menu-card" data-category="coffee">
+            <div class="card__media">
+              <img src="img/menu-coffee-americano.jpg" alt="深色木桌上放置一杯熱深焙美式黑咖啡，呈現琥珀色泡沫">
+            </div>
+            <div class="card__body">
+              <div class="card__meta">
+                <span class="tag tag--accent">高咖啡因</span>
+                <span>提神黑咖啡</span>
+              </div>
+              <h2 class="card__title">深焙美式</h2>
+              <p class="card__text">
+                口感厚實、焦糖與黑巧克力尾韻明確，專為深夜需要快速進入專注狀態的備考與設計工作者打造。
+              </p>
+              <div class="card__price-row">
+                <span class="price-tag">NT$ 150</span>
+                <span class="tag">符合低消</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- 提神黑咖啡 2 -->
+          <article class="card menu-card" data-category="coffee">
+            <div class="card__media">
+              <img src="img/menu-coffee-coldbrew.jpg" alt="透明厚底玻璃杯盛裝冰滴單品咖啡與大冰球">
+            </div>
+            <div class="card__body">
+              <div class="card__meta">
+                <span class="tag tag--accent">長時間緩釋提神</span>
+                <span>提神黑咖啡</span>
+              </div>
+              <h2 class="card__title">冰滴單品</h2>
+              <p class="card__text">
+                低溫慢滴萃取，酸質柔和不刺激腸胃，適合長時間連續閱讀與跨夜辦公飲用。
+              </p>
+              <div class="card__price-row">
+                <span class="price-tag">NT$ 180</span>
+                <span class="tag">符合低消</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- 鮮榨果汁 1 -->
+          <article class="card menu-card" data-category="juice">
+            <div class="card__media">
+              <img src="img/menu-juice-berry.jpg" alt="深紫紅色澤的鮮榨綜合莓果果汁裝於簡約高腳玻璃杯">
+            </div>
+            <div class="card__body">
+              <div class="card__meta">
+                <span class="tag">無咖啡因</span>
+                <span>鮮榨果汁</span>
+              </div>
+              <h2 class="card__title">綜合莓果鮮榨汁</h2>
+              <p class="card__text">
+                新鮮藍莓、覆盆莓與草莓現打，酸甜清爽不膩口，適合深夜不想攝取咖啡因的讀書時光。
+              </p>
+              <div class="card__price-row">
+                <span class="price-tag">NT$ 160</span>
+                <span class="tag">符合低消</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- 鮮榨果汁 2 -->
+          <article class="card menu-card" data-category="juice">
+            <div class="card__media">
+              <img src="img/menu-juice-honey.jpg" alt="蜂蜜檸檬氣泡飲，透明玻璃杯中帶有氣泡與新鮮黃檸檬片">
+            </div>
+            <div class="card__body">
+              <div class="card__meta">
+                <span class="tag">無咖啡因</span>
+                <span>鮮榨果汁</span>
+              </div>
+              <h2 class="card__title">蜂蜜檸檬氣泡飲</h2>
+              <p class="card__text">
+                天然龍眼蜜調和現榨黃檸檬汁與細緻氣泡水，俐落解膩，適合作為長時間專注後的補水首選。
+              </p>
+              <div class="card__price-row">
+                <span class="price-tag">NT$ 150</span>
+                <span class="tag">符合低消</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- 深夜微醺調酒 1 -->
+          <article class="card menu-card" data-category="cocktail">
+            <div class="card__media">
+              <img src="img/menu-cocktail-earlgrey.jpg" alt="伯爵茶琴通寧調酒置於古典高球杯，點綴新鮮橙皮">
+            </div>
+            <div class="card__body">
+              <div class="card__meta">
+                <span class="tag tag--accent">低酒精微醺</span>
+                <span>深夜微醺調酒</span>
+              </div>
+              <h2 class="card__title">伯爵茶琴通寧</h2>
+              <p class="card__text">
+                佛手柑茶香結合琴酒與氣泡通寧水，酒感輕盈不負擔，專為深夜尋找靈感的創作者設計。
+              </p>
+              <div class="card__price-row">
+                <span class="price-tag">NT$ 220</span>
+                <span class="tag">禁止酒駕</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- 深夜微醺調酒 2 -->
+          <article class="card menu-card" data-category="cocktail">
+            <div class="card__media">
+              <img src="img/menu-cocktail-plum.jpg" alt="煙燻梅酒沙瓦盛裝於威士忌杯中，背景帶有暖光散景">
+            </div>
+            <div class="card__body">
+              <div class="card__meta">
+                <span class="tag tag--accent">低酒精微醺</span>
+                <span>深夜微醺調酒</span>
+              </div>
+              <h2 class="card__title">煙燻梅酒沙瓦</h2>
+              <p class="card__text">
+                熟成梅酒帶出淡淡煙燻木質香氣，氣泡清爽易飲，適合作為收工前放鬆思緒的結尾。
+              </p>
+              <div class="card__price-row">
+                <span class="price-tag">NT$ 200</span>
+                <span class="tag">禁止酒駕</span>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="section-footer" style="margin-top: 3rem;">
+          <p class="section-desc" style="font-size: 0.85rem;">
+            ※ 提醒您：未滿十八歲請勿飲酒；飲酒過量，有害健康。本館調酒僅於現場內用提供。
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 全站共用頁尾 -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <p class="footer-brand">深夜自習咖啡廳 24H</p>
+          <p>專為備考學生與深夜工作者打造的靜謐空間。理性、克制、全天候維持最佳專注條件。</p>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">網站導覽</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">首頁</a></li>
+            <li><a href="spaces.html">空間方案</a></li>
+            <li><a href="menu.html">深夜菜單</a></li>
+            <li><a href="about.html">關於品牌</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">營運資訊</h3>
+          <ul class="footer-info">
+            <li>營業時間：24 小時（全年無休）</li>
+            <li>消費規定：按小時計費／低消 NT$ 150</li>
+            <li>線上訂位：<a href="https://booking.example.com" target="_blank" rel="noopener noreferrer" style="color: var(--accent-color);">前往外部訂位系統</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 深夜自習咖啡廳 24H. All rights reserved.</p>
+        <p>請遵守館內靜音公約，共同維護專注環境。</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
